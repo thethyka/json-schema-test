@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/format-assertions.schema.json",
+  "type": "object",
+  "properties": {
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "website": {
+      "type": "string",
+      "format": "uri"
+    },
+    "ipAddress": {
+      "type": "string",
+      "format": "ipv4"
+    },
+    "ipv6Address": {
+      "type": "string",
+      "format": "ipv6"
+    },
+    "createdDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "updatedTime": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "uuid": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "hostName": {
+      "type": "string",
+      "format": "hostname"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/employee.schema.json",
+  "allOf": [
+    { "$ref": "https://example.com/person.schema.json" },
+    {
+      "type": "object",
+      "properties": {
+        "employeeId": {
+          "type": "string",
+          "pattern": "^EMP-[0-9]{5}$"
+        },
+        "department": {
+          "type": "string",
+          "enum": ["engineering", "marketing", "sales", "hr", "finance"]
+        },
+        "salary": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": ["employeeId", "department"]
+    }
+  ]
+}

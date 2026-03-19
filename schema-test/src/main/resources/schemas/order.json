@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/order.schema.json",
+  "type": "object",
+  "properties": {
+    "orderId": {
+      "type": "string",
+      "pattern": "^ORD-[0-9]{6}$"
+    },
+    "customer": {
+      "$ref": "https://example.com/person.schema.json"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/orderItem"
+      },
+      "minItems": 1
+    },
+    "totalAmount": {
+      "type": "number",
+      "minimum": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": ["pending", "processing", "shipped", "delivered", "cancelled"]
+    },
+    "orderDate": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "orderId",
+    "customer",
+    "items",
+    "totalAmount",
+    "status",
+    "orderDate"
+  ],
+  "$defs": {
+    "orderItem": {
+      "type": "object",
+      "properties": {
+        "product": {
+          "$ref": "https://example.com/product.schema.json"
+        },
+        "quantity": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": ["product", "quantity"]
+    }
+  }
+}

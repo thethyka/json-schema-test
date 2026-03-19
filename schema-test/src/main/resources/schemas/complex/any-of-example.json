@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/contact.schema.json",
+  "type": "object",
+  "properties": {
+    "name": { "type": "string" },
+    "contactMethod": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "email": { "type": "string", "format": "email" }
+          },
+          "required": ["email"]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "phone": { "type": "string", "pattern": "^\\+?[0-9]{7,15}$" }
+          },
+          "required": ["phone"]
+        }
+      ]
+    }
+  },
+  "required": ["name", "contactMethod"]
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/article-v202012.json",
+  "type": "object",
+  "properties": {
+    "headline": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 300
+    },
+    "body": {
+      "type": "string"
+    },
+    "author": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "email": { "type": "string", "format": "email" }
+      },
+      "required": ["name"]
+    },
+    "tags": {
+      "type": "array",
+      "prefixItems": [{ "type": "string", "const": "article" }],
+      "items": { "type": "string" },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "publishedDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "rating": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 5,
+      "multipleOf": 0.5
+    }
+  },
+  "required": ["headline", "body", "author"]
+}

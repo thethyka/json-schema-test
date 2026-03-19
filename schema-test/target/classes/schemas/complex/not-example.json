@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/restricted-value.schema.json",
+  "type": "object",
+  "properties": {
+    "value": {
+      "type": "string",
+      "not": {
+        "enum": ["forbidden", "restricted", "banned"]
+      }
+    },
+    "status": {
+      "type": "string"
+    }
+  },
+  "required": ["value"]
+}

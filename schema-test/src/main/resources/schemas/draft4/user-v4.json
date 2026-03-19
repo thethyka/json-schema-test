@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "id": "https://example.com/user-v4.json",
+  "type": "object",
+  "properties": {
+    "username": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 30
+    },
+    "password": {
+      "type": "string",
+      "minLength": 8
+    },
+    "role": {
+      "type": "string",
+      "enum": ["admin", "user", "moderator"]
+    }
+  },
+  "required": ["username", "password", "role"],
+  "additionalProperties": false
+}
