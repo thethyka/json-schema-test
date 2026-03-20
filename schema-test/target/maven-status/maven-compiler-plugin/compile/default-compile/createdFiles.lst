@@ -11,7 +11,6 @@ org/example/errors/ErrorMessageTypeUsage$1.class
 org/example/basic/SchemaFromString.class
 org/example/annotations/AnnotationExample.class
 org/example/Main.class
-org/example/serialization/SerializationExample.class
 org/example/errors/ErrorMessageTypeUsage.class
 org/example/config/SchemaValidatorsConfigExample.class
 org/example/formats/FormatValidationExample.class

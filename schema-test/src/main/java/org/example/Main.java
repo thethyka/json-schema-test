@@ -16,7 +16,7 @@ package org.example;
  * drafts/ - DraftVersionExamples (V4, V6, V7, V201909, V202012, auto-detect)
  * errors/ - ValidationMessageHandling, ErrorMessageTypeUsage, ExceptionHandling
  * formats/ - FormatValidationExample
- * meta/ - JsonMetaSchemaExample, VocabularyExample
+ * meta/ - JsonMetaSchemaExample, VocabularyExample, CustomKeywordExample
  * output/ - OutputFormatExamples (DEFAULT, BOOLEAN, FLAG, LIST, HIERARCHICAL)
  * paths/ - JsonNodePathExample, SchemaLocationExample
  * refs/ - RefResolutionExample, RemoteSchemaExample
@@ -26,6 +26,7 @@ package org.example;
  * annotations/ - AnnotationExample
  * resource/ - SchemaResourceExample
  * result/ - ResultExample
+ * introspection/ - SchemaIntrospectionExample
  */
 public class Main {
     public static void main(String[] args) throws Exception {
@@ -110,6 +111,12 @@ public class Main {
 
         System.out.println("\n>>> result/ResultExample");
         org.example.result.ResultExample.main(args);
+
+        System.out.println("\n>>> meta/CustomKeywordExample");
+        org.example.meta.CustomKeywordExample.main(args);
+
+        System.out.println("\n>>> introspection/SchemaIntrospectionExample");
+        org.example.introspection.SchemaIntrospectionExample.main(args);
 
         System.out.println("\n============================================");
         System.out.println("  All examples completed!");

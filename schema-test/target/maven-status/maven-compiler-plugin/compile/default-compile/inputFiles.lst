@@ -12,6 +12,8 @@
 /Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/errors/ExceptionHandling.java
 /Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/errors/ValidationMessageHandling.java
 /Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/formats/FormatValidationExample.java
+/Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/introspection/SchemaIntrospectionExample.java
+/Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/meta/CustomKeywordExample.java
 /Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/meta/JsonMetaSchemaExample.java
 /Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/meta/VocabularyExample.java
 /Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/output/OutputFormatExamples.java
@@ -22,7 +24,6 @@
 /Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/resource/SchemaResourceExample.java
 /Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/result/ResultExample.java
 /Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/serialization/JsonNodeReaderExample.java
-/Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/serialization/SerializationExample.java
 /Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/walk/ItemWalkExample.java
 /Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/walk/KeywordWalkExample.java
 /Users/karam/Desktop/Personal/json-schema-test/schema-test/src/main/java/org/example/walk/WalkingExample.java
